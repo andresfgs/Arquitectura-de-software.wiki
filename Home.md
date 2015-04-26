@@ -6,10 +6,10 @@
 
 **Integrantes:**
 
-Andrés Felipe García Sierra
-Philippe Guillermo Mora González
-Mónica Tatiana Ortiz Caballero
-Maria Andrea Urrego Arcila
+Andrés Felipe García Sierra  
+Philippe Guillermo Mora González  
+Mónica Tatiana Ortiz Caballero  
+Maria Andrea Urrego Arcila  
 
 
 
