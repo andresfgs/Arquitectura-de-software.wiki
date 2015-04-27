@@ -1,6 +1,8 @@
 
 # ESCENARIOS
 
+[[http://oi58.tinypic.com/28k3ihe.jpg]]
+
 |Escenario #0001||
 |Descripción:|Restaurar el Sistema en menos de un minuto.|
 |Afecta:| Disponibilidad|
