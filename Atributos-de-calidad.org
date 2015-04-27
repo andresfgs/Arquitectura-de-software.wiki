@@ -1,10 +1,10 @@
 
 # ESCENARIOS
 
-|Escenario #0001|
+|*Escenario #0001*|||
 |Descripción:|Restaurar el Sistema en menos de un minuto.|
 |Afecta:| Disponibilidad|
-|Validación del Escenario|
+|*Validación del Escenario*|||
 |Origen del Estimulo|	Interna|
 |Estimulo|	El sistema despliega un mensaje de error en la interfaz|
 |Entorno|	Operación Normal|
