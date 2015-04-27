@@ -1,4 +1,17 @@
 
 # ESCENARIOS
 
+Escenario #0001 |
+Descripción:| Restaurar el Sistema en menos de un minuto.|
+Afecta:| 	 Disponibilidad|
+Validación del Escenario|
+Origen del Estimulo|	Interna|
+Estimulo|	El sistema despliega un mensaje de error en la interfaz|
+Entorno|	Operación Normal|
+Artefacto|	Pantalla de Ingreso de hoja de vida|
+Respuesta|	Que el sistema recupere la información que ya se había diligenciado.
+Que envíe una notificación al facilitador de que hubo un fallo en el sistema.
+Recargar la pantalla con la información recuperada.|
+Medida de la Respuesta|	Menos de 1 minuto|
+	|Cuando el facilitador está ingresando  información en la hoja de vida del candidato bajo condiciones normales y en el momento de guardar la información el sistema falla, el sistema debe  enviar una notificación al facilitador informado del fallo el sistema, recuperar la información que ya se había ingresado y recargar la interfaz con la información recuperada en menos de un minuto.|
 
