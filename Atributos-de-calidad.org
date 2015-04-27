@@ -1,17 +1,27 @@
 
 # ESCENARIOS
 
-[[http://oi58.tinypic.com/28k3ihe.jpg]]
+[[http://oi57.tinypic.com/j0y0kj.jpg]]
 
-|Escenario #0001||
-|Descripción:|Restaurar el Sistema en menos de un minuto.|
-|Afecta:| Disponibilidad|
-|Validación del Escenario||
-|Origen del Estimulo|	Interna|
-|Estimulo|	El sistema despliega un mensaje de error en la interfaz|
-|Entorno|	Operación Normal|
-|Artefacto|	Pantalla de Ingreso de hoja de vida|
-|Respuesta|	Que el sistema recupere la información que ya se había diligenciado. Que envíe una notificación al facilitador de que hubo un fallo en el sistema. Recargar la pantalla con la información recuperada.|
-|Medida de la Respuesta|Menos de 1 minuto|
-|	|Cuando el facilitador está ingresando  información en la hoja de vida del candidato bajo condiciones normales y en el momento de guardar la información el sistema falla, el sistema debe  enviar una notificación al facilitador informado del fallo el sistema, recuperar la información que ya se había ingresado y recargar la interfaz con la información recuperada en menos de un minuto.|
+[[http://oi60.tinypic.com/2yo6cl1.jpg]]
+
+[[http://oi62.tinypic.com/2qmhffr.jpg]]
+
+[[http://oi58.tinypic.com/1z3co3o.jpg]]
+
+[[http://oi60.tinypic.com/o5w577.jpg]]
+
+[[http://oi60.tinypic.com/de1x7s.jpg]]
+
+[[http://oi59.tinypic.com/vhzxwg.jpg]]
+
+[[http://oi62.tinypic.com/b8mq75.jpg]]
+
+[[http://oi57.tinypic.com/1589sea.jpg]]
+
+[[http://oi57.tinypic.com/24uw5eg.jpg]]
+
+[[http://oi60.tinypic.com/rm1hna.jpg]]
+
+[[http://oi62.tinypic.com/2e2mq7r.jpg]]
 
